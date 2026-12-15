@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-14T22:43+01:00",
+ "aggiornato": "2026-12-15T22:42+01:00",
  "dal": "2026-10-18",
- "totale": 619,
- "sessioni": 69,
+ "totale": 627,
+ "sessioni": 71,
  "skill": {
   "trader-alerts": {
    "distretto": "finanza",
@@ -14,7 +14,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68136a3a9e0f86cc35e89",
-   "chiamate": 90,
+   "chiamate": 92,
    "giorni": {
     "2026-10-26": 2,
     "2026-10-27": 13,
@@ -50,14 +50,15 @@
     "2026-12-09": 1,
     "2026-12-10": 2,
     "2026-12-11": 2,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 2
    },
    "modi": {
-    "Script": 90
+    "Script": 92
    },
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-15",
    "insieme": {
-    "trader-backtest": 31,
+    "trader-backtest": 32,
     "trader-data": 8,
     "trader-pro": 1,
     "trader-entry": 1,
@@ -97,7 +98,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6812eb575ce3336c1d9ea",
-   "chiamate": 37,
+   "chiamate": 38,
    "giorni": {
     "2026-10-26": 2,
     "2026-10-27": 1,
@@ -130,15 +131,16 @@
     "2026-12-09": 1,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
    },
    "modi": {
-    "Script": 37
+    "Script": 38
    },
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-15",
    "insieme": {
-    "trader-data": 37,
-    "trader-alerts": 31,
+    "trader-data": 38,
+    "trader-alerts": 32,
     "trader-pro": 1,
     "ponytail": 1,
     "trader-journal": 1
@@ -257,7 +259,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68134acd6ef482a326a99",
-   "chiamate": 48,
+   "chiamate": 49,
    "giorni": {
     "2026-10-26": 7,
     "2026-10-27": 4,
@@ -291,18 +293,19 @@
     "2026-12-09": 1,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
    },
    "modi": {
-    "Script": 48
+    "Script": 49
    },
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-15",
    "insieme": {
-    "trader-backtest": 37,
+    "trader-backtest": 38,
     "trader-alerts": 8,
     "trader-scanner": 1,
     "trader-broker": 2,
-    "trader-journal": 34,
+    "trader-journal": 35,
     "trader-news": 1
    }
   },
@@ -417,7 +420,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6817d8ffdc58d9813f64b",
-   "chiamate": 63,
+   "chiamate": 65,
    "giorni": {
     "2026-10-27": 1,
     "2026-10-29": 2,
@@ -449,16 +452,17 @@
     "2026-12-09": 2,
     "2026-12-10": 2,
     "2026-12-11": 2,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-15": 2
    },
    "modi": {
-    "Script": 63
+    "Script": 65
    },
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-15",
    "insieme": {
     "trader-broker": 4,
     "trader-scanner": 9,
-    "trader-data": 34,
+    "trader-data": 35,
     "trader-backtest": 1,
     "trader-risk": 1
    }
@@ -615,7 +619,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c681698556ec111a7307c0",
-   "chiamate": 56,
+   "chiamate": 58,
    "giorni": {
     "2026-10-27": 6,
     "2026-10-29": 2,
@@ -646,12 +650,13 @@
     "2026-12-09": 1,
     "2026-12-10": 2,
     "2026-12-11": 2,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-15": 2
    },
    "modi": {
-    "Script": 56
+    "Script": 58
    },
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-15",
    "insieme": {
     "trader-data": 1,
     "trader-entry": 1,
@@ -2418,17 +2423,17 @@
   [
    "trader-backtest",
    "trader-data",
-   37
+   38
   ],
   [
    "trader-data",
    "trader-journal",
-   34
+   35
   ],
   [
    "trader-alerts",
    "trader-backtest",
-   31
+   32
   ],
   [
    "trader-news",
@@ -4346,6 +4351,32 @@
     [
      "trader-news",
      3
+    ]
+   ]
+  },
+  "2026-12-15": {
+   "chiamate": 8,
+   "sessioni": 2,
+   "ordine": [
+    [
+     "trader-alerts",
+     2
+    ],
+    [
+     "trader-backtest",
+     1
+    ],
+    [
+     "trader-data",
+     1
+    ],
+    [
+     "trader-journal",
+     2
+    ],
+    [
+     "trader-scanner",
+     2
     ]
    ]
   }
