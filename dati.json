@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-15T22:42+01:00",
+ "aggiornato": "2026-12-16T22:57+01:00",
  "dal": "2026-10-18",
- "totale": 627,
- "sessioni": 71,
+ "totale": 634,
+ "sessioni": 72,
  "skill": {
   "trader-alerts": {
    "distretto": "finanza",
@@ -14,7 +14,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68136a3a9e0f86cc35e89",
-   "chiamate": 92,
+   "chiamate": 93,
    "giorni": {
     "2026-10-26": 2,
     "2026-10-27": 13,
@@ -51,14 +51,15 @@
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-14": 1,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-16": 1
    },
    "modi": {
-    "Script": 92
+    "Script": 93
    },
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "insieme": {
-    "trader-backtest": 32,
+    "trader-backtest": 33,
     "trader-data": 8,
     "trader-pro": 1,
     "trader-entry": 1,
@@ -98,7 +99,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6812eb575ce3336c1d9ea",
-   "chiamate": 38,
+   "chiamate": 39,
    "giorni": {
     "2026-10-26": 2,
     "2026-10-27": 1,
@@ -132,15 +133,16 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
    },
    "modi": {
-    "Script": 38
+    "Script": 39
    },
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "insieme": {
-    "trader-data": 38,
-    "trader-alerts": 32,
+    "trader-data": 39,
+    "trader-alerts": 33,
     "trader-pro": 1,
     "ponytail": 1,
     "trader-journal": 1
@@ -259,7 +261,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68134acd6ef482a326a99",
-   "chiamate": 49,
+   "chiamate": 50,
    "giorni": {
     "2026-10-26": 7,
     "2026-10-27": 4,
@@ -294,18 +296,19 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
    },
    "modi": {
-    "Script": 49
+    "Script": 50
    },
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "insieme": {
-    "trader-backtest": 38,
+    "trader-backtest": 39,
     "trader-alerts": 8,
     "trader-scanner": 1,
     "trader-broker": 2,
-    "trader-journal": 35,
+    "trader-journal": 36,
     "trader-news": 1
    }
   },
@@ -420,7 +423,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6817d8ffdc58d9813f64b",
-   "chiamate": 65,
+   "chiamate": 67,
    "giorni": {
     "2026-10-27": 1,
     "2026-10-29": 2,
@@ -453,16 +456,17 @@
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-14": 2,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-16": 2
    },
    "modi": {
-    "Script": 65
+    "Script": 67
    },
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "insieme": {
     "trader-broker": 4,
     "trader-scanner": 9,
-    "trader-data": 35,
+    "trader-data": 36,
     "trader-backtest": 1,
     "trader-risk": 1
    }
@@ -619,7 +623,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c681698556ec111a7307c0",
-   "chiamate": 58,
+   "chiamate": 60,
    "giorni": {
     "2026-10-27": 6,
     "2026-10-29": 2,
@@ -651,12 +655,13 @@
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-14": 2,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-16": 2
    },
    "modi": {
-    "Script": 58
+    "Script": 60
    },
-   "ultimo": "2026-12-15",
+   "ultimo": "2026-12-16",
    "insieme": {
     "trader-data": 1,
     "trader-entry": 1,
@@ -2423,17 +2428,17 @@
   [
    "trader-backtest",
    "trader-data",
-   38
+   39
   ],
   [
    "trader-data",
    "trader-journal",
-   35
+   36
   ],
   [
    "trader-alerts",
    "trader-backtest",
-   32
+   33
   ],
   [
    "trader-news",
@@ -4361,6 +4366,32 @@
     [
      "trader-alerts",
      2
+    ],
+    [
+     "trader-backtest",
+     1
+    ],
+    [
+     "trader-data",
+     1
+    ],
+    [
+     "trader-journal",
+     2
+    ],
+    [
+     "trader-scanner",
+     2
+    ]
+   ]
+  },
+  "2026-12-16": {
+   "chiamate": 7,
+   "sessioni": 1,
+   "ordine": [
+    [
+     "trader-alerts",
+     1
     ],
     [
      "trader-backtest",
