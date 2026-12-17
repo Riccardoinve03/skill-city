@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-16T22:57+01:00",
+ "aggiornato": "2026-12-17T22:43+01:00",
  "dal": "2026-10-18",
- "totale": 634,
- "sessioni": 72,
+ "totale": 650,
+ "sessioni": 75,
  "skill": {
   "trader-alerts": {
    "distretto": "finanza",
@@ -14,7 +14,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68136a3a9e0f86cc35e89",
-   "chiamate": 93,
+   "chiamate": 95,
    "giorni": {
     "2026-10-26": 2,
     "2026-10-27": 13,
@@ -52,14 +52,15 @@
     "2026-12-11": 2,
     "2026-12-14": 1,
     "2026-12-15": 2,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 2
    },
    "modi": {
-    "Script": 93
+    "Script": 95
    },
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-backtest": 33,
+    "trader-backtest": 34,
     "trader-data": 8,
     "trader-pro": 1,
     "trader-entry": 1,
@@ -99,7 +100,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6812eb575ce3336c1d9ea",
-   "chiamate": 39,
+   "chiamate": 40,
    "giorni": {
     "2026-10-26": 2,
     "2026-10-27": 1,
@@ -134,15 +135,16 @@
     "2026-12-11": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 39
+    "Script": 40
    },
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-data": 39,
-    "trader-alerts": 33,
+    "trader-data": 40,
+    "trader-alerts": 34,
     "trader-pro": 1,
     "ponytail": 1,
     "trader-journal": 1
@@ -158,7 +160,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6810e8ac2d0db3fb321dd",
-   "chiamate": 76,
+   "chiamate": 77,
    "giorni": {
     "2026-10-27": 6,
     "2026-10-29": 6,
@@ -184,14 +186,15 @@
     "2026-12-04": 8,
     "2026-12-08": 1,
     "2026-12-10": 3,
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 76
+    "Script": 77
    },
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-timemachine": 18,
+    "trader-timemachine": 19,
     "trader-alerts": 45,
     "trader-risk": 14,
     "trader-data": 2,
@@ -210,7 +213,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c681b1a1eddcf75ec21c1b",
-   "chiamate": 31,
+   "chiamate": 32,
    "giorni": {
     "2026-10-27": 1,
     "2026-10-29": 1,
@@ -236,15 +239,16 @@
     "2026-12-04": 1,
     "2026-12-08": 1,
     "2026-12-10": 4,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 31
+    "Script": 32
    },
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-exit": 16,
-    "trader-risk": 23,
+    "trader-exit": 17,
+    "trader-risk": 24,
     "trader-timemachine": 9,
     "trader-entry": 7,
     "trader-broker": 5,
@@ -261,7 +265,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68134acd6ef482a326a99",
-   "chiamate": 50,
+   "chiamate": 51,
    "giorni": {
     "2026-10-26": 7,
     "2026-10-27": 4,
@@ -297,18 +301,19 @@
     "2026-12-11": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 50
+    "Script": 51
    },
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-backtest": 39,
+    "trader-backtest": 40,
     "trader-alerts": 8,
     "trader-scanner": 1,
     "trader-broker": 2,
-    "trader-journal": 36,
+    "trader-journal": 37,
     "trader-news": 1
    }
   },
@@ -322,7 +327,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6818c910cf4c136a0b01b",
-   "chiamate": 31,
+   "chiamate": 32,
    "giorni": {
     "2026-10-27": 2,
     "2026-10-29": 2,
@@ -348,18 +353,19 @@
     "2026-12-04": 1,
     "2026-12-08": 1,
     "2026-12-10": 2,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 31
+    "Script": 32
    },
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "insieme": {
     "trader-scanner": 1,
-    "trader-news": 26,
+    "trader-news": 27,
     "trader-alerts": 1,
     "trader-broker": 1,
-    "trader-exit": 25,
+    "trader-exit": 26,
     "trader-budget": 7
    }
   },
@@ -373,7 +379,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68165a11cddb502ee7fa4",
-   "chiamate": 29,
+   "chiamate": 30,
    "giorni": {
     "2026-10-27": 1,
     "2026-10-29": 1,
@@ -399,16 +405,17 @@
     "2026-12-04": 1,
     "2026-12-08": 1,
     "2026-12-10": 2,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 29
+    "Script": 30
    },
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "insieme": {
     "trader-alerts": 1,
-    "trader-budget": 16,
-    "trader-entry": 25,
+    "trader-budget": 17,
+    "trader-entry": 26,
     "trader-timemachine": 12,
     "trader-risk": 4
    }
@@ -423,7 +430,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6817d8ffdc58d9813f64b",
-   "chiamate": 67,
+   "chiamate": 69,
    "giorni": {
     "2026-10-27": 1,
     "2026-10-29": 2,
@@ -457,16 +464,17 @@
     "2026-12-11": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 2
    },
    "modi": {
-    "Script": 67
+    "Script": 69
    },
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "insieme": {
     "trader-broker": 4,
     "trader-scanner": 9,
-    "trader-data": 36,
+    "trader-data": 37,
     "trader-backtest": 1,
     "trader-risk": 1
    }
@@ -482,7 +490,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c681e393b5e97c3e6694f4",
-   "chiamate": 58,
+   "chiamate": 59,
    "giorni": {
     "2026-10-27": 1,
     "2026-10-29": 3,
@@ -512,15 +520,16 @@
     "2026-12-09": 4,
     "2026-12-10": 3,
     "2026-12-11": 3,
-    "2026-12-14": 3
+    "2026-12-14": 3,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 58
+    "Script": 59
    },
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-entry": 26,
-    "trader-scanner": 28,
+    "trader-entry": 27,
+    "trader-scanner": 29,
     "trader-alerts": 1,
     "trader-data": 1
    }
@@ -572,7 +581,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c6816f9afeef77891e6094",
-   "chiamate": 34,
+   "chiamate": 35,
    "giorni": {
     "2026-10-27": 2,
     "2026-10-29": 1,
@@ -598,15 +607,16 @@
     "2026-12-04": 2,
     "2026-12-08": 1,
     "2026-12-10": 3,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 34
+    "Script": 35
    },
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-budget": 23,
-    "trader-timemachine": 17,
+    "trader-budget": 24,
+    "trader-timemachine": 18,
     "trader-broker": 14,
     "trader-alerts": 4,
     "trader-journal": 1,
@@ -623,7 +633,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c681698556ec111a7307c0",
-   "chiamate": 60,
+   "chiamate": 62,
    "giorni": {
     "2026-10-27": 6,
     "2026-10-29": 2,
@@ -656,17 +666,18 @@
     "2026-12-11": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 2
    },
    "modi": {
-    "Script": 60
+    "Script": 62
    },
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "insieme": {
     "trader-data": 1,
     "trader-entry": 1,
     "trader-journal": 9,
-    "trader-news": 28,
+    "trader-news": 29,
     "trader-alerts": 1
    }
   },
@@ -680,7 +691,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c681c7b259caab7f6386f6",
-   "chiamate": 29,
+   "chiamate": 30,
    "giorni": {
     "2026-10-27": 1,
     "2026-10-29": 1,
@@ -706,15 +717,16 @@
     "2026-12-04": 1,
     "2026-12-08": 1,
     "2026-12-10": 2,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Script": 29
+    "Script": 30
    },
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "insieme": {
-    "trader-risk": 17,
-    "trader-broker": 18,
+    "trader-risk": 18,
+    "trader-broker": 19,
     "trader-exit": 12,
     "trader-budget": 9,
     "trader-alerts": 1
@@ -2406,14 +2418,15 @@
    "oggetto": null,
    "infra": [],
    "notion": null,
-   "chiamate": 1,
+   "chiamate": 2,
    "giorni": {
-    "2026-11-21": 1
+    "2026-11-21": 1,
+    "2026-12-17": 1
    },
    "modi": {
-    "Caricata da Claude": 1
+    "Caricata da Claude": 2
    },
-   "ultimo": "2026-11-21",
+   "ultimo": "2026-12-17",
    "insieme": {
     "skill-scout": 1
    }
@@ -2428,52 +2441,52 @@
   [
    "trader-backtest",
    "trader-data",
-   39
+   40
   ],
   [
    "trader-data",
    "trader-journal",
-   36
+   37
   ],
   [
    "trader-alerts",
    "trader-backtest",
-   33
+   34
   ],
   [
    "trader-news",
    "trader-scanner",
-   28
+   29
   ],
   [
    "trader-entry",
    "trader-news",
-   26
+   27
   ],
   [
    "trader-entry",
    "trader-exit",
-   25
+   26
   ],
   [
    "trader-budget",
    "trader-risk",
-   23
+   24
   ],
   [
    "trader-broker",
    "trader-timemachine",
-   18
+   19
   ],
   [
    "trader-risk",
    "trader-timemachine",
-   17
+   18
   ],
   [
    "trader-budget",
    "trader-exit",
-   16
+   17
   ],
   [
    "trader-broker",
@@ -4408,6 +4421,64 @@
     [
      "trader-scanner",
      2
+    ]
+   ]
+  },
+  "2026-12-17": {
+   "chiamate": 16,
+   "sessioni": 3,
+   "ordine": [
+    [
+     "watchvideo",
+     1
+    ],
+    [
+     "trader-alerts",
+     2
+    ],
+    [
+     "trader-backtest",
+     1
+    ],
+    [
+     "trader-data",
+     1
+    ],
+    [
+     "trader-journal",
+     2
+    ],
+    [
+     "trader-scanner",
+     2
+    ],
+    [
+     "trader-news",
+     1
+    ],
+    [
+     "trader-entry",
+     1
+    ],
+    [
+     "trader-exit",
+     1
+    ],
+    [
+     "trader-budget",
+     1
+    ],
+    [
+     "trader-risk",
+     1
+    ],
+    [
+     "trader-timemachine",
+     1
+    ],
+    [
+     "trader-broker",
+     1
     ]
    ]
   }
