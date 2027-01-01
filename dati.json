@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-31T23:46+01:00",
+ "aggiornato": "2027-01-01T22:43+01:00",
  "dal": "2026-10-18",
- "totale": 920,
- "sessioni": 108,
+ "totale": 923,
+ "sessioni": 111,
  "skill": {
   "trader-alerts": {
    "distretto": "finanza",
@@ -14,7 +14,7 @@
     "pacchetto"
    ],
    "notion": "https://www.notion.so/406fcd1c89c68136a3a9e0f86cc35e89",
-   "chiamate": 146,
+   "chiamate": 149,
    "giorni": {
     "2026-10-26": 2,
     "2026-10-27": 13,
@@ -63,12 +63,13 @@
     "2026-12-28": 5,
     "2026-12-29": 6,
     "2026-12-30": 6,
-    "2026-12-31": 5
+    "2026-12-31": 5,
+    "2027-01-01": 3
    },
    "modi": {
-    "Script": 146
+    "Script": 149
    },
-   "ultimo": "2026-12-31",
+   "ultimo": "2027-01-01",
    "insieme": {
     "trader-backtest": 43,
     "trader-data": 10,
@@ -5049,6 +5050,16 @@
     [
      "trader-timemachine",
      2
+    ]
+   ]
+  },
+  "2027-01-01": {
+   "chiamate": 3,
+   "sessioni": 3,
+   "ordine": [
+    [
+     "trader-alerts",
+     3
     ]
    ]
   }
